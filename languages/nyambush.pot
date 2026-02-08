@@ -1,0 +1,309 @@
+# Copyright (C) 2026 Nyambush
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nyambush 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/youichi-uda/nyambush/issues\n"
+"POT-Creation-Date: 2026-02-06 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: nyambush.php
+msgid "Nyambush requires PHP %s or higher. Please update your PHP version."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Nyambush Settings"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Nyambush"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Connection"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Connected"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Your site is connected to Nyambush."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Not Connected"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Enter your API key to connect."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "API Key"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Get your API key from"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Nyambush Dashboard"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Domain ID"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Automatically set when connected."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Sync Settings"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Configure how often your site data is synced with Nyambush."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Sync Frequency"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Hourly"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Twice Daily"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Daily"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Weekly"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Invalid API key format. Please check your key and try again."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Connection failed: %s"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Successfully connected to Nyambush!"
+msgstr ""
+
+#: includes/class-nyambush-api.php
+msgid "Plugin is not configured. Please enter your API key."
+msgstr ""
+
+#: includes/class-nyambush-api.php
+msgid "Plugin is not configured."
+msgstr ""
+
+#: includes/class-nyambush-api.php
+msgid "Connection failed."
+msgstr ""
+
+#: includes/class-nyambush-api.php
+msgid "Sync failed."
+msgstr ""
+
+#: includes/class-nyambush-api.php
+msgid "Failed to retrieve status."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Permission denied."
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Actions"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Test Connection"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Sync Now"
+msgstr ""
+
+#: admin/views/settings-page.php
+#: admin/views/dashboard-widget.php
+msgid "Last sync: %s"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Data Preview"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "This is what will be sent to Nyambush:"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "WordPress"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "PHP"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Plugins"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Themes"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Debug Mode"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "On"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Off"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "SSL"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Yes"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "No"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Admin Users"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Total Users"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "About Nyambush"
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Nyambush is an Attack Surface Management platform that monitors your WordPress site for vulnerabilities."
+msgstr ""
+
+#: admin/views/settings-page.php
+msgid "Visit nyambush.app"
+msgstr ""
+
+#: includes/class-nyambush-widget.php
+msgid "Nyambush Security Status"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Unable to retrieve security status. Please check your connection."
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Go to Settings"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Critical"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "High"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Medium"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Low"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+#, php-format
+msgid "%d Critical"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+#, php-format
+msgid "%d High"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+#, php-format
+msgid "%d Medium"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+#, php-format
+msgid "%d Low"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "No issues found"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "Vulnerable Plugins"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+#, php-format
+msgid "Last scan: %s"
+msgstr ""
+
+#: admin/views/dashboard-widget.php
+msgid "View Full Report"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Testing connection..."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Syncing data..."
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Success!"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Error"
+msgstr ""
+
+#: includes/class-nyambush-admin.php
+msgid "Are you sure you want to sync now?"
+msgstr ""
